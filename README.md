@@ -102,3 +102,9 @@ start http://127.0.0.1:8123/index.html
 - `shots/mobile_sheet.png` —— 手机端设置抽屉展开
 - `shots/mobile_focus.png` —— 手机端散开态
 - `shots/mobile_live_pages.png` —— 手机直接访问 GitHub Pages 线上版
+
+## 许可
+
+本项目自有代码采用 MIT + NO CLAUDE License（MITNC-1.0），见 [LICENSE](LICENSE)。
+
+vendor/ 下的第三方库（three、mediapipe 等）仍遵循各自许可证，不被本许可替换。
